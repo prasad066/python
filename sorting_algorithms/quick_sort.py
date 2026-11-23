@@ -4,7 +4,7 @@ def quick_sort(arr):
     pivot=len(arr)-1
     i=0
     for j in range(len(arr)-1):
-        if arr[j]<=arr[pivot]:
+        if arr[j]<arr[pivot]:
             arr[i],arr[j]=arr[j],arr[i]
             i+=1
     arr[pivot],arr[i]=arr[i],arr[pivot]
